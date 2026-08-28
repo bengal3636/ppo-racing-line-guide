@@ -1,0 +1,5 @@
+condition,mean_lap_time_seconds,participants,notes
+First run without guide,57.352,20,Initial familiarization run
+Second run without guide,56.0875,20,Comparison baseline
+Run with AI path guide,54.5185,20,Mean improvement of 1.569 seconds versus second run
+

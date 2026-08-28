@@ -1,0 +1,16 @@
+{
+  "run_id": "91",
+  "behavior_name": "Basic",
+  "trainer_type": "ppo",
+  "training_steps_requested": 1000000,
+  "final_checkpoint_steps": 1000046,
+  "final_checkpoint_reward": 183.6378256479899,
+  "summary_frequency": 10000,
+  "engine_time_scale": 20,
+  "mlagents_version": "1.0.0",
+  "unity_package_version": "3.0.0-exp.1",
+  "torch_version": "2.2.2+cu121",
+  "model_path": "Assets/Basic.onnx",
+  "notes": "Sanitized summary. Raw checkpoints, TensorBoard event files, host paths, and machine metadata are intentionally excluded."
+}
+

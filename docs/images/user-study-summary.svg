@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">Mean lap time across the three user-study runs</title>
+  <desc id="desc">Mean lap times were 57.352 seconds, 56.0875 seconds, and 54.5185 seconds. The third run used the AI path guide.</desc>
+  <rect width="1100" height="500" fill="#ffffff"/>
+  <text x="550" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172033">User Study — Mean Lap Time (n=20)</text>
+  <text x="550" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5c667a">Lower is faster · fixed-order within-subject comparison</text>
+
+  <line x1="235" y1="400" x2="1000" y2="400" stroke="#c5cad3" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#697386">
+    <text x="235" y="426" text-anchor="middle">0</text>
+    <text x="362.5" y="426" text-anchor="middle">10</text>
+    <text x="490" y="426" text-anchor="middle">20</text>
+    <text x="617.5" y="426" text-anchor="middle">30</text>
+    <text x="745" y="426" text-anchor="middle">40</text>
+    <text x="872.5" y="426" text-anchor="middle">50</text>
+    <text x="1000" y="426" text-anchor="middle">60 sec</text>
+  </g>
+  <g stroke="#edf0f4" stroke-width="1">
+    <line x1="362.5" y1="120" x2="362.5" y2="400"/>
+    <line x1="490" y1="120" x2="490" y2="400"/>
+    <line x1="617.5" y1="120" x2="617.5" y2="400"/>
+    <line x1="745" y1="120" x2="745" y2="400"/>
+    <line x1="872.5" y1="120" x2="872.5" y2="400"/>
+    <line x1="1000" y1="120" x2="1000" y2="400"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <text x="210" y="165" text-anchor="end" font-size="18" fill="#172033">Run 1 · no guide</text>
+    <rect x="235" y="135" width="731.24" height="48" rx="8" fill="#9aa5b5"/>
+    <text x="950" y="166" text-anchor="end" font-size="18" font-weight="700" fill="#ffffff">57.352 s</text>
+
+    <text x="210" y="260" text-anchor="end" font-size="18" fill="#172033">Run 2 · no guide</text>
+    <rect x="235" y="230" width="715.12" height="48" rx="8" fill="#66758f"/>
+    <text x="934" y="261" text-anchor="end" font-size="18" font-weight="700" fill="#ffffff">56.0875 s</text>
+
+    <text x="210" y="355" text-anchor="end" font-size="18" fill="#172033">Run 3 · AI guide</text>
+    <rect x="235" y="325" width="695.11" height="48" rx="8" fill="#1e9b74"/>
+    <text x="914" y="356" text-anchor="end" font-size="18" font-weight="700" fill="#ffffff">54.5185 s</text>
+  </g>
+
+  <rect x="690" y="440" width="310" height="40" rx="20" fill="#e7f6f1"/>
+  <text x="845" y="466" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15785b">Observed change vs Run 2: −1.569 s</text>
+</svg>
